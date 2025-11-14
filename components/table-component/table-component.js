@@ -1,13 +1,25 @@
+
+
 new gridjs.Grid({
-  columns: ["Name", "Email", "Phone Number"],
+  columns: ["Challenge ", "Description", "Phone Number"],
   data: [
-    ["John", "john@example.com", "(353) 01 222 3333"],
-    ["Mark", "mark@gmail.com", "(01) 22 888 4444"],
-    ["Eoin", "eoin@gmail.com", "0097 22 654 00033"],
-    ["Sarah", "sarahcdd@gmail.com", "+322 876 1233"],
-    ["Afshin", "afshin@mail.com", "(353) 22 87 8356"],
+    ["Sensor placement variability", "Different skin sites give varying readings", "Calibration and multi site standardization"],
+    ["Thermal Condutivity", "Thermal conductivity of the device container to ensure accurate ambient temperature reading", "To be tested once a working device is available "],
+    ["User Comfort", "Ensuring that user is comfortable while wearing the device and no irritation", "3D Printed enclosures that is lined with silicone for softer adhesion."],
+    ["Sweat and Moisture Resistance", "Electronic intereference and loss of adhesion", "Sealed the compartment with silicone to maintain hydrophobic properties"],
+    ["Power Limitation", "Unknown runtime", "To test when the device is ready and that the container would support wireless charging."],
   ],
 }).render(document.getElementById("table-1"));
+
+
+new gridjs.Grid({
+  columns: ["Sensor ", "Part Number"],
+  data: [
+    ["Temperature Sensor", "TMP117"],
+    ["IMU Sensor","ICM20948"],
+    ["PPG and ECG","MAX86176"]
+  ],
+}).render(document.getElementById("table-2"));
 
 class TableComponent extends HTMLElement {
   static get observedAttributes() {

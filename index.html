@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Project Title</title>
+  <title>EIM-405 : Exploring sensor network for heat health assesment </title>
   <link rel="icon" href="./favicon.ico" type="image/x-icon">
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.16.0/cdn/themes/light.css" />
@@ -34,34 +34,49 @@
 </head>
 
 <body>
+   <image-component tag="NUS" source="assets/NUS.png"
+          subtitle=""></image-component>
   <div class="content">
-    <h1>Project Title</h1>
+    <h1>EIM-405 : Exploring sensor network for heat health assesment</h1>
 
     <!-- This is the team member component use to display details about your team members -->
     <div class="team-member-wrapper">
-      <team-member avatar="assets/blackranger.png" name="Black" department="Mechanical Engineering"
-        year="1993"></team-member>
-      <team-member avatar="assets/yellowranger.png" name="Yellow" department="Computer Engineering"
-        year="1993"></team-member>
-      <team-member avatar="assets/redranger.png" name="Red" department="Electrical Engineering"
-        year="1993"></team-member>
-      <team-member avatar="assets/pinkranger.png" name="Pink" department="Biomedical Engineering"
-        year="1993"></team-member>
-      <team-member avatar="assets/blueranger.png" name="Blue" department="Chemical Engineering"
-        year="1993"></team-member>
+      <team-member avatar="assets/Profile.jpg" name="Naufal Ilham Muhammad" department="Biomedical Engineering"
+        year="2023"></team-member>
     </div>
 
     <!-- This is a divide from the shoelace library for aesthetic purpose -->
     <sl-divider></sl-divider>
+    <div class="acknowledgement">
+      <h2>Acknowledgement</h2>
+      <p>
+        I would like to extend our heartfelt gratitude to everyone who has contributed to our project in one way or another. 
+        Your support has been invaluable in ensuring its smooth progress, and I could not have accomplished this without you.
 
+      </p>
+      <h3> Project Supervisor:</h3>
+      <p>Dr. Yen Shih-Cheng,
+        Dr. Wu Chang Sheng
+      </p>
+      <h3> Mentor: </h3>
+      <p>Xue Bing, 
+        Juliette-Ngan,
+        Areeb Shahid
+      </p>
+      </div>
+
+   
+    
+     <!-- This is a divide from the shoelace library for aesthetic purpose -->
+    <sl-divider></sl-divider>
     <!-- This is the table-of-content component use to define all of the link directly to each section -->
     <div class="table-of-content">
       <h2>Table of Contents</h2>
       <sl-tree>
         <sl-tree-item expanded>
-          <a href="#section-header-1">1. Section Header 1</a>
+          <a href="#section-header-1">1. Introduction</a>
           <sl-tree-item>
-            <a href="#sub-section-1-header-1">1.1. Sub-section Header 1</a>
+            <a href="#sub-section-1-header-1">1.1 Background</a>
           </sl-tree-item>
           <sl-tree-item>
             <a href="#sub-section-1-header-2">1.2. Sub-section Header 2</a>
@@ -89,59 +104,150 @@
 
       <!-- This is an example of what a section might look like -->
       <div id="section-header-1">
-        <h2> 1. Section Header 1 </h2>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-          magna
-          aliqua. Tincidunt ornare massa eget egestas. At tellus at urna condimentum mattis pellentesque id nibh tortor.
-          Elementum sagittis vitae et leo duis ut diam. Morbi tristique senectus et netus et malesuada fames.
-          Suspendisse
-          ultrices gravida dictum fusce ut placerat orci. Risus nullam eget felis eget nunc lobortis mattis aliquam
-          faucibus
-          (Brody, 2007). Eget sit amet tellus cras adipiscing enim eu turpis egestas. Aliquet nibh praesent tristique
-          magna
-          sit amet purus. Adipiscing bibendum est ultricies integer quis auctor elit sed. Fermentum et sollicitudin ac
-          orci
-          phasellus egestas tellus rutrum. At in tellus integer feugiat scelerisque varius morbi enim nunc. Volutpat
-          blandit
-          aliquam etiam erat velit scelerisque in. Id diam maecenas ultricies mi eget mauris pharetra et. Nec dui nunc
-          mattis
-          enim ut tellus elementum sagittis vitae.
-        </p>
+        <h2> 1. Introduction </h2>
       </div>
-
       <div id="sub-section-1-header-1">
-        <h3>1.1 Sub-section Header 1</h3>
+        <h3>1.1 Background </h3>
         <p>
-          Ultrices dui sapien eget mi. Nunc mi ipsum faucibus vitae aliquet nec ullamcorper sit. Dolor purus non enim
-          praesent elementum facilisis. Lacus vestibulum sed arcu non odio euismod lacinia at. Metus aliquam eleifend mi
-          in nulla. Lacus sed viverra tellus in hac habitasse platea. Varius quam quisque id diam vel quam elementum
-          pulvinar. Eleifend quam adipiscing vitae proin sagittis nisl rhoncus. Diam ut venenatis tellus in metus
-          vulputate. Lorem ipsum dolor sit amet consectetur adipiscing elit pellentesque. Venenatis lectus magna
-          fringilla
-          urna. In nisl nisi scelerisque eu ultrices. Velit egestas dui id ornare arcu odio ut sem nulla. Quam id leo in
-          vitae. Egestas congue quisque egestas diam in arcu cursus euismod quis. Porttitor leo a diam sollicitudin
-          tempor
-          id eu nisl.
+          Heat Stress and exertional heat illness (EHI) pose severe health risk in physically demanding
+          environments such as military training, firefighting, outdoor labor, and competitive
+          sports. With increasing global temperature, sustained exposure to high ambient temperatures
+          , combined with intense physical activity, can result in heat exhaustion, dehydration, and heat stroke, 
+          conditions that may cause permanent injury or fatalities if goes undetected.
+        </p>
+        <p>
+          The most reliable indicator of heat strain is by measuring the core body temperature (CBT).
+          However, current measurement method are either invasive, such as rectal measurement, or inaccurate when relying
+          on a single-site non-invasive sensors such as wrist or forehead thermometers. There is a need for a 
+          comprehensive , real-time, and non-invasive system capable of accurately estimating EHI risk during active conditions.
         </p>
       </div>
 
       <div id="sub-section-1-header-2">
-        <h3>1.2 Sub-section Header 2</h3>
+        <h3>1.2 Problem Statement</h3>
         <p>
-          Fermentum dui faucibus in ornare quam viverra orci. Donec ultrices tincidunt arcu non sodales. A diam maecenas
-          sed enim ut sem viverra. Semper viverra nam libero justo laoreet sit. Mi sit amet mauris commodo quis. Auctor
-          augue mauris augue neque gravida in fermentum et. Auctor elit sed vulputate mi sit amet. Maecenas pharetra
-          convallis posuere morbi leo urna. Sem nulla pharetra diam sit amet nisl. Id nibh tortor id aliquet lectus.
-          Nibh
-          nisl condimentum id venenatis a condimentum vitae sapien. Convallis posuere morbi leo urna molestie at
-          elementum.
+          Existing single-point wearable sensors fail to capture the complex and dynamic thermal
+          responses of the human body. Core temperature estimation from a single surface point is affected
+          by skin perfusion, sweat rate, and ambient conditions, leading to poor accuracy.
         </p>
-
-        <!-- This is an example of how you might use the image component -->
-        <image-component tag="image" source="assets/requirement.png"
-          subtitle="Image 1: iDP suggested pathway"></image-component>
+        </div>
+      <div id="sub-section-1-header-3"> 
+        <h3>1.3 Project Aim</h3>
+        <p>
+          This project aims to develop a Multimodal Multi-Site(MMS) wearable sensor network
+          that intergrates miniaturised wireless sensors for measuring temperature, heart rate, and 
+          motion across multiple body regions. Through sensor fusion and real0time processing, the 
+          system will provide accurate heat strain indices and enable early warning for EHI
+        </p>
       </div>
+      
+    </div>
+
+    <sl-divider></sl-divider>
+
+    <div>
+      <div id="section-header-2">
+        <h2>2. Literature Review</h2>
+      </div>
+      <div id="sub-section-2-header-1">
+        <h3>2.1 Current Approaches to Non-Invasive Core Temperature Monitoring</h3>
+        <p>
+          Most commercial and research-grade wearables estimate the CBT using a single-site skin
+          sensor and thermal modelling. For instance, double-sensor or dual heat flux method
+          placed on the chest or forehead estimate CBT by modelling heat flow between the body
+          and environment. 
+        </p>
+        <p>
+          A recent study validated a chest-patch dual-heat-flux sensor, reporting root mean square
+          error (RMSE) values betweem 0.18 to 0.34 celcius compared to rectal temperature during walking under
+          heat exposure (PubMed,2022).
+
+          Similiarly, a paper by Frontier in Physiology compared a double-sensor wearable to oral
+          and rectal measurements, confirming reasonable agreement but noted errors under motion and ambient
+          temperature changes (Frontier in Physiology,2023). 
+        </p>
+        <p>
+          While these systems achieve good accuracy in static and laboratory settings, their performance
+          deteriorates in dynamic, real-qorld conditions due to sweat, clothing, insulation, and movement artifacts.
+        </p>
+      </div>
+
+      <div id="sub-section-2-header-2">
+        <h3>2.2 Algorithmic and Machine Learning Advances</h3>
+        <p>
+          Beyond hardware, algorithmic approaches have attempted to improve estimation accuracy.
+          A paper by Sensors presented a systematic review of twenty-five algorithms predicting
+          CBT from wearable data. Many achieved clinical validity with RMSE less than 0.5 celcius , but
+          most lacked the robustness across diverse individuals and enivronmental conditions.
+        </p>
+        <p>
+          Physiological Measurement(2025) evaluated the Kenzen wearable, which used skin temperature
+          , heart rate, and environmental data in a machine learning model. It achieved a mean absolute
+          error of 0.15 celcius, demonstrating the promise of multimodal data. However, this system
+          still relied on limited sensor sites and struggled under high-intensity exercise.
+        </p>
+        <p>
+          These findings support the potential of sensor fusion and machine learning, but also 
+          highlight the need for richer data sources and personalization to handle variability in 
+          physiology and ambient conditions. 
+        </p>
+      </div>
+
+      <div id="sub-section-2-header-3">
+        <h3>2.3 Field Performance and Limitations of Existing Systems</h3>
+        <p>
+          When deployed in operational environments, most single-sensor or chest-mounted systems
+          show reduced sensitivity. A 2023 military training study using the Zephyr Bioharness found that
+          wearable-estimated CBT often failed to flag EHI cases. Many subjects with clinical heat stroke
+          recorded below risk thresholds, producing false negatives.(PubMed, 2023)
+
+        </p>
+        <p>
+          Similiarly, BMC Public Health (2025) reviewed wearable use by outdoor workers and 
+          concluded that while acceptance wwas high, most device lacked high-fidelity internal 
+          temperature tracking and intergration of environmental context.
+        </p>
+        <p>
+          These results emphasize the gap between laboratory accuracy and field reliability, whcih is 
+          a key challenge for heat stress management in high-risk settings.
+        </p>
+        <!-- This is an example of how you might use the image component >
+        <image-component tag="image" source="assets/requirement.png"
+          subtitle="Image 1: iDP suggested pathway"></image-component-->
+      </div>
+
+      <div id="sub-section-2-header-4">
+        <h3>2.4 Gaps identified in Literature</h3>
+        <p>
+          From the reviewed studies, several key research gaps emerge:
+        </p>
+        <ol>
+          <li>
+            Single-site Limitations: Most existing wearables rely on temperature from one
+            body locations, ignoring inter-regional variability caused by local blood flow
+            , sweat rate, and insulation.
+          </li>
+          <br/>
+          <li>
+            Lack of Multimodal integration: Heart rate, gait variability, and environmental parameters
+            are known to influence heat strain but are rarely fuseed into a unified model.
+          </li>
+          <br/>
+          <li>
+            Poor Generalisation under motion or clothing: Many algorithms are calibrated for 
+            specific lab conditions and fail when subjects wear protective gear or perform intense activity
+          </li>
+          <br/>
+          <li>
+            Limited real-time adapability: Few systems include real-time predictive analytics for early
+            intervention before critical thresholds are reached.
+          </li>
+        </ol>
+        <p>
+          These limitations demonstrate that current systems, while valuable, cannot yet deliver
+          robust, real-time, individual EHI risk assesment in dynamic environment.
+        </p>
+      </div>  
     </div>
 
 
@@ -149,70 +255,301 @@
     <br />
     <sl-divider></sl-divider>
     <div>
-      <div id="section-header-2">
-        <h2>2. Section Header 2</h2>
-        <p>
-          Ornare arcu dui vivamus arcu felis bibendum ut tristique et. Mi proin sed libero enim sed faucibus turpis in
-          eu. Odio ut sem nulla pharetra diam sit. Nibh cras pulvinar mattis nunc sed blandit libero. Lacus sed viverra
-          tellus in hac habitasse platea dictumst vestibulum. At augue eget arcu dictum varius duis. Mauris ultrices
-          eros in cursus turpis massa (Lindberg, 1967). Libero nunc consequat interdum varius sit amet mattis. Ut ornare
-          lectus sit amet est placerat in egestas erat. Elementum curabitur vitae nunc sed. Proin nibh nisl condimentum
-          id venenatis a condimentum vitae sapien (Chamberlin et al., 2008). Vitae tempus quam pellentesque nec nam
-          aliquam sem.
-        </p>
+      <div id="section-header-3">
+        <h2>3. Project Methodology</h2>
       </div>
 
-      <div id="sub-section-2-header-1">
-        <h3>2.1. Sub-section Header 1</h3>
+      <div id="sub-section-3-header-1">
+        <h3>3.1. Problem of Interest</h3>
         <p>
-          Pellentesque nec nam aliquam sem et tortor consequat. Et netus et malesuada fames ac turpis egestas maecenas.
-          Eu tincidunt tortor aliquam nulla facilisi. Nunc aliquet bibendum enim facilisis gravida. Elementum pulvinar
-          etiam non quam lacus (Moll et al., 2011; Parker & Fox, 2010). Blandit cursus risus at ultrices mi. Arcu dui
-          vivamus arcu felis bibendum ut tristique. Porttitor rhoncus dolor purus non enim praesent elementum facilisis.
-          Mauris in aliquam sem fringilla. Non quam lacus suspendisse faucibus. Tristique senectus et netus et malesuada
-          fames ac. <a href="#image">Link to the image above</a>
+          While the core objective of this project is to enable multimodal and multi-site monitoring 
+          of physiological parameters related to heat strain, a key engineering challenge lies in the
+          physical intergration and deployment of these sensing modules on the human body.
+        </p>
+        <p>
+          The problem interest focuses on the design and development of the wearable device container, which
+          must securely house the sensing component while maintaining user comfort, measurement realiability,
+          and adaptaability to different body regions. Unlike traditional rigid enclosure, this container
+          must conform to the curved surfaces of the body, such as the chest, upper arm, thigh, or back, and remain
+          stable under motion and perspiration.
+        </p>
+        <p>
+          Hence, this phase of the project emphasizes iterative mechanical and ergonomic design to achieve
+          flexible, durable and user-friendly sensor housing that supports reliable physiological monitoring
+          
         </p>
 
-        <!-- This is an example of how you might use the video component -->
+        <!-- This is an example of how you might use the video component >
         <video-component tag="rick" source="https://www.youtube.com/embed/dQw4w9WgXcQ"
-          subtitle="Video: Never gonna give you up?"></video-component>
+          subtitle="Video: Never gonna give you up?"></video-component-->
       </div>
-
-      <div id="sub-section-2-header-2">
-        <h3>2.2. Sub-section Header 2</h3>
+      <div id="sub-section-3-header-2">
+        <h3>3.2. Systems Design Overview</h3>
         <p>
-          Vitae proin sagittis nisl rhoncus mattis rhoncus urna neque viverra. Dignissim convallis aenean et tortor at
-          risus viverra adipiscing. Facilisi nullam vehicula ipsum a arcu cursus. Adipiscing elit pellentesque
-          habitant
-          morbi tristique senectus et netus. Turpis massa tincidunt dui ut ornare lectus. Suspendisse sed nisi lacus
-          sed. Diam volutpat commodo sed egestas egestas fringilla phasellus faucibus. Ut ornare lectus sit amet est
-          placerat in egestas. Magna fringilla urna porttitor rhoncus. Imperdiet dui accumsan sit amet.
+          Our solution consists of integrated sensors as you can see in the figure below.
+        </p>
+        <image-component tag="image" source="assets/Picture1.png"
+        subtitle="Image 1: Solutions"></image-component>
+        <p>
+          Which would consist of these sensors:
+        </p>
+        <table-component subtitle="Table 1: List of sensors">
+      <div id="table-2"></div>
+      </table-component>
+      <p>
+        The block diagram below would explain on how all these parts are connected together. Having the battery powering up all the sensors
+        while the sensors would send the measurement data towards the control module and said data would then be saved onto the flash chip.
+      </p>
+      <image-component tag="image" source="assets/Picture2.png"
+        subtitle="Image 2: Block Diagram"></image-component>
+  
+      <image-component tag="image" source="assets/Picture3.png"
+        subtitle="Image 3: PCB Layout"></image-component>
+      
+      </div>
+      <div id="sub-section-3-header-3">
+        <h3>3.3. Design Objectives</h3>
+        <p> The design of the wearable contianer is guided by several key objectives :
+          <ol>
+            <li>
+              Comfortability -- The container should flexibly adapt to various body contours and orientation without compromising
+              contact between the sensors and the skin.
+            </li>
+            <br/>
+            <li>
+              Modularity -- It should support quicl replacement or rearrangment of sensors for different study configurations.
+            </li>
+            <br/>
+            <li>
+              Breathability -- The material and form factor must minimize skin irritation, sweat accumulation, and heat retention.
+            </li>
+            <br/>
+            <li>
+              Secure Attachment -- The container must remain stable during movement, compatible with stretchable straps that ensure even pressure distribution.
+            </li>
+            <br/>
+            <li>
+              Protection of Electronics -- The enclosure should protect sensitive electronics from moisture, mechanical stress, and impact.
+            </li>
+            <br/>
+            <li>
+              Ease of Fabrication -- Each design iteration should be manufacturable using common prototyping techniques such as 3D printing, silicone casting, or flexible polymer molding.
+            </li>
+          </ol>
         </p>
 
         <!-- This is an example of how you might use the table component -->
-        <table-component subtitle="Table: Demo table">
+        <!--table-component subtitle="Table: Demo table">
           <div id="table-1"></div>
-        </table-component>
+        </table-component-->
+      </div>
+
+      <div id="sub-section-3-header-4">
+        <h3>3.4 Iterative Design Process</h3>
+        <p>
+          The development follows a human-centered and iterative design workflow, where feedback from early prototypes directly informs subsequent refinements. The major iterations are summarized below.
+          <image-component tag="image" source="assets/Silicone_encapsulation.png"
+          subtitle="Image 4: Encapsulated Electronics"></image-component>
+          <br/>
+          The focus would be on how to contain the silicone encapsulation in image 1, to allow the device to be worn with straps.
+        </p>
+        <p>
+          <ol>
+            <li>
+              Iteration 1 –Baseline Enclosure : 
+              <ul>
+                <li>Objective: Establish a proof-of-concept container for sensor placement and electrical integration  
+                </li>
+                <li>Material: TPU(Thermoplastic Polyurethane) using FDM 3D printing.</li>
+                <image-component tag="image" source="assets/Container_V1.png"
+                subtitle="Image 5: Container Version 1"></image-component>
+                <image-component tag="image" source="assets/Container_V1_Stress_test.png"
+                subtitle="Image 6: Container Version 1 Stress Analysis"></image-component>
+                <br/>
+                <li>Findings: Provided structural stability but limited flexibility; discomfort when worn on curved surfaces such as the arm and thigh; poor adhesion with the skin under motion. Stress was not properlly distributed to the whole container.</li>
+                <li>Insights: Need for softer, adaptive materials and improved strap integration.</li>
+              </ul>
+            </li>
+            <br/>
+            <li>
+              Iteration 2 – Semi-Flexible Housing : 
+              <ul>
+                <li>Objective: Introduce flexibility and improve skin conformity.</li>
+                <li>Material: TPU (thermoplastic polyurethane).</li>
+                <li>Design Changes: Added an opening in the middle to allow the device to be worn in a horizontal confirguration.</li>
+                <image-component tag="image" source="assets/Container_V2.png"
+                subtitle="Image 7: Container Version 2"></image-component>
+                <image-component tag="image" source="assets/Container_V2_Stress_test.png"
+                subtitle="Image 8: Container Version 2 Stress Analysis"></image-component>
+                <br/>
+                <li>Findings: Device is able to be configured horizontally but awkward and weak linkage when strapped on to the body.</li>
+                <li>Insights: Reinforcement is needed to ensure the fitting to the body has increased comfort as well as stronger connections.</li>
+              </ul>
+              <br/>
+            <li>
+              Iteration 3 - Flatter Design :
+              <ul>
+                <li>Objetive: Further improve skin conformity and flexibility</li>
+                <li>Material: TPU</li>
+                <li>Design Changes: Alteration of the strap holder's position to allow better comformity and curving to body parts.</li>
+                <image-component tag="image" source="assets/Container_V3.png"
+                subtitle="Image 9: Container Version 3"></image-component>
+                <image-component tag="image" source="assets/Container_V3_Stress_test.png"
+                subtitle="Image 10: Container Version 3 Stress Analysis"></image-component>
+                <br/>
+                <li>Findings: Better comfort and fit; however, more stressed was experienced on the connector</li>
+                <li>Insights: Reinforcement needed to reduce the stress experienced.</li>
+            </ul>
+            </li>
+            <br/>
+            <li>Iteration 4 - Total revamp of design :
+              <ul>
+                <li>Objective: Revamping of design to reduce material and complexity. </li>
+                <li>Material: TPU</li>
+                <li>Design Changes: circular design that uses friction fitting to hold the device with added curvature.</li>
+                <image-component tag="image" source="assets/Container_V5.png"
+                subtitle="Image 11: Container Version 4"></image-component>
+                <image-component tag="image" source="assets/Container_V5_Stress_test.png"
+                subtitle="Image 12: Container Version 4 Stress Analysis"></image-component>
+                <image-component tag="image" source="assets/Container_V5.5.png"
+                subtitle="Image 13: Container Version 4.5"></image-component>
+                <image-component tag="image" source="assets/Container_V5.5_Stress_test.png"
+                subtitle="Image 14: Container Version 4.5 Stress Analysis"></image-component>
+                <br/>
+                <li>Findings: Although the print time and material needed was siignificantly lower, the joints do experience further stress and that the friction fitting was not enough to ensure the stability of the device.</li>
+                <li>Insights: Going back to the previous design while including the curvature design into it. </li>
+              </ul>
+            </li>
+            <br/>
+            <li> Iteration 5 - Separation of Horizontal and Vertical components :
+              <ul>
+                <li>Objective: To go back to the original design while separating the individual components </li>
+                <li>Material: TPE (Thermoplastic Elastomer) </li>
+                <li>Design Changes: Separate the device into two parts to have a less bulkier look with added curvature to increase strength</li>
+                <image-component tag="image" source="assets/Container_V4.1.png"
+                subtitle="Image 15: Container Version 5.1"></image-component>
+                <image-component tag="image" source="assets/Container_V4.1_Stress_test.png"
+                subtitle="Image 16: Container Version 5.1 Stress Analysis"></image-component>
+                <image-component tag="image" source="assets/Container_V4.2.png"
+                subtitle="Image 17: Container Version 5.2"></image-component>
+                <image-component tag="image" source="assets/Container_V4.2_Stress_test.png"
+                subtitle="Image 18: Container Version 5.2 Stress Analysis"></image-component>
+                <br/>
+                <li>Findings: The curve designs has significantly reduce the amount of stress being experienced by the container, which allows better performance and conformity to the skin while maintaining strength. </li>
+                <li>Insights: Stress has been reduced, with curved straps holder. Next interation would improve on changing the designs to be more ergonomic with more curves to reduce the chances of the device snagging.</li>
+              </ul>
+            </li>
+            <br/>
+            <li>Iteration 6 - Increased Ergonomics with more curves :
+              <ul>
+                <li>Objective: Increasing the ergonomics of the device to reduce chances of snagging</li>
+                <li>Material: TPE with Silicone Lining</li>
+                <li>Design Changes: More rounded edges with microchannels to increase silicone adhesion to the base. Electronics is now embedded into the container itself without the silicone encapsulation.</li>
+                <image-component tag="image" source="assets/Container_V6.png"
+                subtitle="Image 19: Container Version 6"></image-component>
+                <image-component tag="image" source="assets/Container_V6_Stress_test.png"
+                subtitle="Image 20: Container Version 6 Stress Analysis"></image-component>
+                <image-component tag="image" source="assets/Container_V6_section.png"
+                subtitle="Image 21: Container Version 6 Section Analysis"></image-component>
+                <image-component tag="image" source="assets/Container_V7.png"
+                subtitle="Image 22: Container Version 7"></image-component>
+                <image-component tag="image" source="assets/Container_V7_section.png"
+                subtitle="Image 23: Container Version 7 Section Analysis"></image-component>
+                <image-component tag="image" source="assets/Container_V7_Stress_test.png"
+                subtitle="Image 24: Container Version 7 Stress Analysis"></image-component>
+                <br/>
+                <li>Findings: The microchannels allows a physical lock for the layer of silicone to increase stability and adhesion to the skin. The improved curved edges reduces snagging occurence as well as stress loads on the joins.</li>
+                <li>Insights: The new design would need to be further tested for its functionality with the sensors.</li>
+              </ul>
+            </li>
+          </ol>
+        </p>
+
+      </div>
+      <div id="sub-section-3-header-5">
+        <h3>3.5. Testing the Design</h3>
+        <p>A quick test of each design is done by using the container with the silicone encapsulation, and doing physical activities with it. We would measure if the design was correct by measuring the comfort of the container and how well it keeps the encapsulation in place with dynamic movement and sweat being present. </p>
+        <image-component tag="image" source="assets/Testing_horizontal.jpg"
+        subtitle="Image 25: Example of testing in Horizontal configuration"></image-component>
+        <br/>
+        <image-component tag="image" source="assets/Testing_vertical.jpg"
+        subtitle="Image 26: Example of testing in Vertical configuration"></image-component>
       </div>
     </div>
 
+    
+    <br />
+    <br />
+    <sl-divider></sl-divider>
+    <div>
+      <div id="section-header-4">
+      <h2> 4.Challenges and Shortcomings </h2>
+      </div>
+
+      <div>
+        <p>One of the major challenges encountered in this project was the absence of a fully operational sensing device during the early stages of container design and iteration. Without a complete hardware prototype containing active sensors and circuitry, it was difficult to evaluate how different enclosure materials, wall thicknesses, and mounting configurations might influence signal quality, thermal behavior, and overall system functionality. This limitation meant that early iterations of the container were designed primarily based on dimensional estimates and theoretical considerations rather than empirical feedback. Consequently, design refinements such as venting geometry, internal supports, and sensor alignment features had to be postponed until the functional device became available for integration tests. This delay emphasized the importance of parallel development between the hardware and mechanical teams to ensure iterative validation and compatibility between the sensing modules and their physical housing.</p>
+        <p>Another key challenge was achieving reliable adhesion between the soft silicone overmold and the rigid 3D-printed encapsulation. Silicone is a chemically inert and non-polar material that naturally resists bonding to most substrates, including common 3D printing materials such as PLA and TPU. Initial attempts to mechanically interlock the layers or use conventional adhesives resulted in delamination and poor sealing under flexing or sweat exposure. To overcome this, surface plasma treatment was introduced to modify the surface energy of the printed enclosure, allowing the silicone to adhere more effectively during curing. While this method improved bonding consistency, it added complexity to the fabrication workflow and required careful control of plasma exposure parameters to avoid material degradation. The experience highlighted the challenges of integrating soft and rigid materials in wearable systems and underscored the need for process optimization when developing hybrid enclosures for body-mounted devices.</p>
+        <image-component tag="image" source="assets/Surface_test.jpg"
+        subtitle="Image 27: Silicone Surface Testing"></image-component>
+        <p>Image 24 shows the different strength and time the 3D printed part was put into the plasma treatment amchine. It was concluded that the best material adhesion comes from treating the part with 50% power at 2 minute.</p>
+      
+      </div>
+      <p>The table below summarises other small shortcoming that was faced during the project.</p>
+      <br/>
+      <table-component subtitle="Table 2: Challenges faced during the project">
+      <div id="table-1"></div>
+      </table-component>
+      
+
+      
+      <br/>
+    </div> 
+
+    <br />
+    <br />
+    <sl-divider></sl-divider>
+    <div>
+      <div id="section-header-5">
+      <h2> 5.Future Plans </h2>
+      </div>
+      <p>Moving forward, the project will prioritize establishing a more integrated development workflow between hardware, sensor, and mechanical design teams to ensure that enclosure iterations can be tested on a fully functional prototype at each stage. This will allow for real-time feedback on how design changes affect sensing accuracy, comfort, and durability. Concurrently, further material experiments will be conducted to optimize the bonding between silicone and rigid encapsulations — including testing alternative surface primers, mechanical interlock geometries, and plasma treatment parameters for improved reliability and scalability. In parallel, modular mock-up devices will be fabricated to simulate sensor configurations and enable rapid enclosure prototyping without risking damage to electronic components. The ultimate goal is to achieve a robust, manufacturable, and ergonomic container design that ensures sensor stability, wearer comfort, and reliable physiological signal acquisition under dynamic real-world conditions.</p>
+      <image-component tag="image" source="assets/Gantt.png"
+        subtitle="Image 28: Gantt Chart"></image-component>
+    </div>
     <!-- This is an example of how you can use the references component to create references -->
     <div id="references" class="references">
       <sl-divider></sl-divider>
       <h2>References</h2>
       <ul>
         <li>
-          Brody, J. E. (2007, December 11). Mental reserves keep brain agile. The New York Times. Retrieved from
-          http://www.dowjones.com/factiva/
+          Buller, M. J., Tharion, W. J., Cheuvront, S. N., Montain, S. J., Kenefick, R. W., Castellani, J. W., Latzka, W. A., Roberts, W. S., Richter, M., Jenkins, O. C., & Hoyt, R. W. (2013). Estimation of human core temperature from sequential heart rate observations. Physiological Measurement, 34(7), 781–798. https://doi.org/10.1088/0967-3334/34/7/781
         </li>
         <li>
-          Chamberlin, J., Novotney, A., Packard, E., & Price, M. (2008, May). Enhancing worker well-being: Occupational
-          health psychologists convene to share their research on work, stress, and health. Monitor on Psychology,
-          39(5), 26-29.
+          Pascoe, D. D., Shanely, R. A., Smith, L. L., & Gladden, L. B. (2022). Heat stress and exercise: New insights into physiological mechanisms and health implications. Comprehensive Physiology, 12(4), 4365–4387. https://doi.org/10.1002/cphy.c210041
         </li>
         <li>
-          Jones, T. J., & Fields, N. (2003). Emotional quotient and personality. E-Journal of Applied Psychology, 2(2),
-          38-45. Retrieved from http://ejournalappliedpsyc/index.php/ejap
+         Schraefel, M. C., Houghton, D., & Jones, A. M. (2020). Wearable sensors for monitoring physical strain and exertional heat illness in field conditions. Frontiers in Physiology, 11, 947. https://doi.org/10.3389/fphys.2020.00947
+        </li>
+        <li>
+          Dolson, C. M., Harlow, E. R., Phelan, D. M., Gabbett, T. J., Gaal, B., McMellen, C., Geletka, B. J., Calcei, J. G., Voos, J. E., & Seshadri, D. R. (2022). Wearable Sensor Technology to Predict Core Body Temperature: A Systematic Review. Sensors, 22(19), 7639. https://doi.org/10.3390/s22197639
+        </li>
+        <li>
+          Tokizawa, K., Shimuta, T., & Tsuchimoto, H. (2022). Validity of a wearable core temperature estimation system in heat using patch-type sensors on the chest. Journal of Thermal Biology, 108, 103294. https://doi.org/10.1016/j.jtherbio.2022.103294
+        </li>
+        <li>
+          Hintz, C., Presley, D. M., & Butler, C. R. (2023). Heat stroke burden and validity of wearable-derived core temperature estimation during elite military training. The Physician and Sportsmedicine. Advance online publication. https://www.google.com/search?q=https://doi.org/10.1080/00913847.2023.2190729
+        </li>
+        <li>
+          Friedrich, J., Schick, T. S., Mess, F., & Blaschke, S. (2025). Wearable device-based interventions in heat-exposed outdoor workers—A scoping review and an explanatory intervention model. BMC Public Health, 25(1), Article 2893. https://www.google.com/search?q=https://doi.org/10.1186/s12889-025-24262-2
+        </li>
+        <li>
+          Moyen, N. E., Bapat, R. C., Tan, B., Hunt, L. A., Jay, O., & Mündel, T. (2021). Accuracy of algorithm to non-invasively predict core body temperature using the Kenzen wearable device. International Journal of Environmental Research and Public Health, 18(24), 13126. https://doi.org/10.3390/ijerph182413126
+        </li>
+        <li>
+          Eisenkraft, A., Goldstein, N., Fons, M., Tabi, M., Sherman, A. D., Ben Ishay, A., Merin, R., & Nachman, D. (2023). Comparing body temperature measurements using the double sensor method within a wearable device with oral and core body temperature measurements using medical grade thermometers—a short report. Frontiers in Physiology, 14, Article 1279314. https://doi.org/10.3389/fphys.2023.1279314
+        </li>
+        <li>
+          Ellebrecht, D. B., Gola, D., & Kaschwich, M. (2022). Evaluation of a wearable in-ear sensor for temperature and heart rate monitoring: A pilot study. Journal of Medical Systems, 46(12), 91. https://doi.org/10.1007/s10916-022-01872-6
         </li>
       </ul>
     </div>
