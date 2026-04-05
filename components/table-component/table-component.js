@@ -21,6 +21,15 @@ new gridjs.Grid({
   ],
 }).render(document.getElementById("table-2"));
 
+new gridjs.Grid({
+  columns: [" ", "RMSE °C"],
+  data: [
+    ["DataLogger VS HRPC", "0.9606 °C"],
+    ["DataLogger VS Calera","0.2604 °C"],
+    ["Calera VS HRPC","0.7549 °C"]
+  ],
+}).render(document.getElementById("table-3"));
+
 class TableComponent extends HTMLElement {
   static get observedAttributes() {
     return ["subtitle"];

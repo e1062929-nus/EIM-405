@@ -61,7 +61,15 @@
       <h3> Mentor: </h3>
       <p>Xue Bing, 
         Juliette-Ngan,
-        Areeb Shahid
+        Areeb Shahid,
+        Saurav Ghante,
+        Zhang Wei
+      </p>
+      <h3> Staff: </h3>
+      <p>
+        John Marlo Ramos Asinas,
+        Cheuk-Au Yan,
+        How Yee Teng
       </p>
       </div>
 
@@ -74,16 +82,11 @@
       <h2>Table of Contents</h2>
       <sl-tree>
         <sl-tree-item expanded>
+          <a href="#Abstract">Abstract</a>
+        </sl-tree-item>
+        <sl-tree-item expanded>
           <a href="#section-header-1">1. Introduction</a>
-          <sl-tree-item>
-            <a href="#sub-section-1-header-1">1.1 Background</a>
-          </sl-tree-item>
-          <sl-tree-item>
-            <a href="#sub-section-1-header-2">1.2. Problem Statement</a>
-          </sl-tree-item>
-          <sl-tree-item>
-            <a href="#sub-section-1-header-3">1.3. Project Aim</a>
-          </sl-tree-item>
+       
         </sl-tree-item>
 
         <sl-tree-item expanded>
@@ -98,7 +101,10 @@
             <a href="#sub-section-2-header-3">2.3. Field Performance and Limitations of Existing Systems</a>
           </sl-tree-item>
           <sl-tree-item>
-            <a href="#sub-section-2-header-4">2.4. Gaps identified in Literature</a>
+            <a href="#sub-section-2-header-4">2.4. Neurological and Cognitive Effects of Hyperthermia</a>
+          </sl-tree-item>
+           <sl-tree-item>
+            <a href="#sub-section-2-header-5">2.5. Comparison with Existing Wearable Monitoring Systems used in Lab</a>
           </sl-tree-item>
         </sl-tree-item>
 
@@ -116,17 +122,18 @@
           <sl-tree-item>
             <a href="#sub-section-3-header-4">3.4. Iterative Design Process</a>
           </sl-tree-item>
-          <sl-tree-item>
-            <a href="#sub-section-3-header-5">3.5. Testing the Design</a>
-          </sl-tree-item>
         </sl-tree-item>
 
         <sl-tree-item expanded>
-          <a href="#section-header-4">4.Challenges and Shortcomings</a>
+          <a href="#section-header-4">4.Results and Findings</a>
         </sl-tree-item>
 
         <sl-tree-item expanded>
-          <a href="#section-header-5">5. Future Plans</a>
+          <a href="#section-header-5">5. Conclusion</a>
+        </sl-tree-item>
+
+        <sl-tree-item expanded>
+          <a href="#section-header-6">6. Future Plans</a>
         </sl-tree-item>
 
         <sl-tree-item>
@@ -137,48 +144,41 @@
     <sl-divider></sl-divider>
 
     <div>
-
+      <div id="Abstract">
+        <h2>Abstract</h2>
+      </div>
+      <div>
+        <p>
+          Heat stress and exertional heat illness (EHI) are critical health concerns in physically demanding environments such as military training, sports, and outdoor labour. Prolonged exposure to elevated temperatures combined with physical exertion can impair thermoregulation, leading to heat exhaustion, heat stroke, and severe physiological and neurological consequences. While core body temperature is the most reliable indicator of heat strain, existing measurement techniques are either invasive or limited in accuracy when relying on single-site wearable sensors.
+        </p>
+        <p>
+          This project presents the design and development of a multimodal multisite (MMMS) wearable sensor network for heat health assessment. The system integrates multiple sensing modalities, including photoplethysmography (PPG) for heart rate monitoring, skin temperature sensing, heat flux sensing, and motion tracking using an inertial measurement unit (IMU). These sensors are embedded within a compact wearable node featuring a robust encapsulation designed for conformability, durability, and user comfort.
+        </p>
+        <p>
+          Experimental validation was conducted to evaluate sensor performance. PPG measurements were compared against both an optical reference device and an Electrocardiogram (ECG) -based chest strap, while temperature sensors were validated using a controlled environmental chamber across physiologically relevant temperature ranges. Results demonstrate that the system is capable of reliably capturing physiological signals associated with heat stress.
+        </p>
+        <p>
+          The proposed multisite and multimodal approach addresses key limitations of existing wearable devices and provides a foundation for future development of predictive heat health monitoring systems.
+        </p>
+      </div>
       <!-- This is an example of what a section might look like -->
       <div id="section-header-1">
-        <h2> 1. Introduction </h2>
+        <h2>1. Introduction </h2>
       </div>
-      <div id="sub-section-1-header-1">
-        <h3>1.1 Background </h3>
+      <div>
         <p>
-          Heat Stress and exertional heat illness (EHI) pose severe health risk in physically demanding
-          environments such as military training, firefighting, outdoor labor, and competitive
-          sports. With increasing global temperature, sustained exposure to high ambient temperatures
-          , combined with intense physical activity, can result in heat exhaustion, dehydration, and heat stroke, 
-          conditions that may cause permanent injury or fatalities if goes undetected.
+          Heat stress is an increasingly significant global health concern, exacerbated by rising environmental temperatures and increased exposure to extreme heat conditions. Individuals engaged in physically demanding activities are particularly vulnerable, as metabolic heat production combined with environmental heat exposure can exceed the body’s thermoregulatory capacity. This can lead to exertional heat illness (EHI), a spectrum of conditions ranging from mild heat exhaustion to life-threatening heat stroke.
         </p>
         <p>
-          The most reliable indicator of heat strain is by measuring the core body temperature (CBT).
-          However, current measurement method are either invasive, such as rectal measurement, or inaccurate when relying
-          on a single-site non-invasive sensors such as wrist or forehead thermometers. There is a need for a 
-          comprehensive , real-time, and non-invasive system capable of accurately estimating EHI risk during active conditions.
+          Continuous monitoring of physiological parameters is essential for early detection of heat strain. Wearable technologies have emerged as promising tools for real-time monitoring; however, most existing systems rely on single-site measurements, which may not accurately reflect whole-body physiological responses.
+        </p>
+        <p>
+          Thermoregulatory responses vary spatially across the human body due to differences in blood perfusion, muscle activity, and environmental exposure. Similarly, cardiovascular and motion-related signals are influenced by local physiological conditions and external factors such as movement and sensor placement. As a result, single-site wearable devices may provide incomplete or biased representations of an individual’s physiological state.
+        </p>
+        <p>
+          This project addresses these limitations through the development of a multisite wearable sensing platform that integrates multiple physiological modalities within a distributed sensing architecture. By combining thermal, cardiovascular, and motion data, the system aims to provide a more comprehensive assessment of heat stress.
         </p>
       </div>
-
-      <div id="sub-section-1-header-2">
-        <h3>1.2 Problem Statement</h3>
-        <p>
-          Existing single-point wearable sensors fail to capture the complex and dynamic thermal
-          responses of the human body. Core temperature estimation from a single surface point is affected
-          by skin perfusion, sweat rate, and ambient conditions, leading to poor accuracy.
-        </p>
-        </div>
-      <div id="sub-section-1-header-3"> 
-        <h3>1.3 Project Aim</h3>
-        <p>
-          This project aims to develop a Multimodal Multi-Site(MMS) wearable sensor network
-          that intergrates miniaturised wireless sensors for measuring temperature, heart rate, and 
-          motion across multiple body regions. Through sensor fusion and real0time processing, the 
-          system will provide accurate heat strain indices and enable early warning for EHI
-        </p>
-      </div>
-      
-    </div>
-
     <sl-divider></sl-divider>
 
     <div>
@@ -217,7 +217,7 @@
           most lacked the robustness across diverse individuals and enivronmental conditions.
         </p>
         <p>
-          Physiological Measurement(2025) evaluated the Kenzen wearable, which used skin temperature
+          Physiological Measurement (2025) evaluated the Kenzen wearable, which used skin temperature
           , heart rate, and environmental data in a machine learning model. It achieved a mean absolute
           error of 0.15 celcius, demonstrating the promise of multimodal data. However, this system
           still relied on limited sensor sites and struggled under high-intensity exercise.
@@ -240,7 +240,7 @@
         </p>
         <p>
           Similiarly, BMC Public Health (2025) reviewed wearable use by outdoor workers and 
-          concluded that while acceptance wwas high, most device lacked high-fidelity internal 
+          concluded that while acceptance wwas high, most devices lacked high-fidelity internal 
           temperature tracking and intergration of environmental context.
         </p>
         <p>
@@ -251,32 +251,60 @@
         <image-component tag="image" source="assets/requirement.png"
           subtitle="Image 1: iDP suggested pathway"></image-component-->
       </div>
-
       <div id="sub-section-2-header-4">
-        <h3>2.4 Gaps identified in Literature</h3>
+        <h3>2.4 Neurological and Cognitive Effects of Hyperthermia</h3>
         <p>
-          From the reviewed studies, several key research gaps emerge:
+          Hyperthermia can significantly impair cognitive functions. Elevated body temperatures have been shown
+          to affect attention, memory, and decision-making ability. These impairments are particularly concerning 
+          in occupational environment where individuals must maintain situational awareness and motor coordination.(Gujarathi & Bhole, 2019)
+        </p>
+        <p>
+          Wearables containing Inertial Measurement Unit (IMU) sensors, enable monitoring of human movement and gait dynamics.
+          Changes in gait variability have been associated with neurological impairments and cognitive stress, which could 
+          have been aggravated by hyperthermia. Incorporating the sensors provides an additional detail insights into the body's neuromotor
+          response to environmental stressor such as heat exposure.(Walter & Carraretto, 2016)
+        </p>
+      </div>
+      <div id="sub-section-2-header-5">
+        <h3>2.5 Comparison with Existing Wearable Monitoring Systems used in Lab</h3>
+        <p>
+          Existing wearable devices such as the Polar Verity Sense and the greenTEG CALERA Research demonstrate strong performance in specific domains but are limited in scope.
+        </p>
+        <p>
+          The Polar Verity Sense focuses on heart rate monitoring using PPG, while the greenTEG CALERA system estimates core temperature using heat flux for thermal sensing. Both systems are primarily single-site devices and lack integration of multiple physiological modalities.(Zhang et al., 2015)
+        </p>
+        <p>
+          The system developed in this project addresses these limitations by integrating multisite and multimodal sensing within a unified wearable platform.
+        </p>
+        <p>The approach of multi-site sensing, combines spatially distributed measures of heat exchange with complementary physiological signals. For example, incorporating heat flux measurements from multiple body sites could enable construction of a more comprehensive “heat exchange map” of an individual’s body surface (Figure 1). This richer spatial characterisation may improve estimation of net heat strain and strengthen downstream assessment of EHI risk.(Tamura et al., 2022)</p>
+        <image-component tag="image" source="assets/Thermal_Mapping.png"
+        subtitle="Image 1: Envisioned mapping of individual’s body surface to provide comprehensive heat exchange map"></image-component>
+      </div>
+      <div id="sub-section-2-header-6">
+        <h3>2.6 Gaps identified in Literature</h3>
+        <p>
+          From the reviewed studies, several key research gaps emerged:
         </p>
         <ol>
           <li>
-            Single-site Limitations: Most existing wearables rely on temperature from one
+            Single-site limitations: most existing wearables rely on temperature from one
             body locations, ignoring inter-regional variability caused by local blood flow
             , sweat rate, and insulation.
           </li>
           <br/>
           <li>
-            Lack of Multimodal integration: Heart rate, gait variability, and environmental parameters
-            are known to influence heat strain but are rarely fuseed into a unified model.
+            Lack of multimodal integration: heart rate, gait variability, and environmental parameters
+            are known to influence heat strain but are rarely fused into a unified model
           </li>
           <br/>
           <li>
-            Poor Generalisation under motion or clothing: Many algorithms are calibrated for 
-            specific lab conditions and fail when subjects wear protective gear or perform intense activity
+            Poor generalisation under motion or clothing: many algorithms are calibrated for 
+            specific lab conditions and failed when subjects wear protective gear or performed intense activity
           </li>
           <br/>
           <li>
-            Limited real-time adapability: Few systems include real-time predictive analytics for early
-            intervention before critical thresholds are reached.
+            Limited real-time adapability: only few systems include real-time predictive analytics for early
+            intervention before critical thresholds are reached
           </li>
         </ol>
         <p>
@@ -305,7 +333,7 @@
         <p>
           The problem interest focuses on the design and development of the wearable device container, which
           must securely house the sensing component while maintaining user comfort, measurement realiability,
-          and adaptaability to different body regions. Unlike traditional rigid enclosure, this container
+          and adaptability to different body regions. Unlike traditional rigid enclosure, this container
           must conform to the curved surfaces of the body, such as the chest, upper arm, thigh, or back, and remain
           stable under motion and perspiration.
         </p>
@@ -321,11 +349,12 @@
       </div>
       <div id="sub-section-3-header-2">
         <h3>3.2. Systems Design Overview</h3>
+        <h4>Version 1:</h4>
         <p>
-          Our solution consists of integrated sensors as you can see in the figure below.
+          The solution for the first version of the device consists of integrated sensors for temperature, IMU sensors, and PPG.
         </p>
         <image-component tag="image" source="assets/Picture1.png"
-        subtitle="Image 1: Solutions"></image-component>
+        subtitle="Image 2: Version 1 Sensors"></image-component>
         <p>
           Which would consist of these sensors:
         </p>
@@ -337,12 +366,57 @@
         while the sensors would send the measurement data towards the control module and said data would then be saved onto the flash chip.
       </p>
       <image-component tag="image" source="assets/Picture2.png"
-        subtitle="Image 2: Block Diagram"></image-component>
+        subtitle="Image 3: Block Diagram"></image-component>
   
       <image-component tag="image" source="assets/Picture3.png"
-        subtitle="Image 3: PCB Layout"></image-component>
-      
-      </div>
+        subtitle="Image 4: PCB Layout"></image-component>
+
+      <h4>Version 2: </h4>
+      <p> In this version, a Heat Flux Sensor (HFS) was added, and the additional temperature sensor was removed. The device was also programmed to enter a low power sleep mode when it detects long periods of inactivity to prevent complete battery depletion. The device was designed to be smaller and provided a wake button for it to wake up after it enters sleep-mode. Antennas were incorrectly configured during the Printed Circuit Board (PCB) design resulting in weak Bluetooth range. The HFS was obtaining measurements but saturated completely at higher readings and required further investigation.</p>
+      <p> Hardware Features: </p>
+      <image-component tag="image" source="assets/System_Archi.png"
+        subtitle="Image 5: Version 2 system architecture"></image-component>
+      <ul>
+        <li>
+          PPG
+        </li>
+        <br/>
+        <li>6-Azis IMU</li><br/><li>HFS</li><br/><li>Temperature Sensor</li><br/><li>Magnetometer</li><br/><li>Wake Button</li><br/><li>NFC Wireless Charging</li>
+        
+      </ul>
+
+      <image-component tag="image" source="assets/Version2_PCB.png"
+        subtitle="Image 6: Version 2 PCB Layout"></image-component>
+      <image-component tag="image" source="assets/Updated_Board.png"
+        subtitle="Image 7: Figure A. Top left: Encapsulated MMMS prototype sensor. Bottom left: MMMS prototype worn on arm with straps. Right: Board layout of MMMS prototype printed circuit board. (A: microcontroller unit, B: charging antenna, C: PPG acquisition modules, D: heat flux and temperature sensor, E: 6-axis IMU and magnetometer) "></image-component>
+      <h4> Version 3</h4>
+      <p>Version 3 of the PCB includes a longer base to incorporate and allow the PCB to fold optimally without applying extensive force onto the joins. The gain for the HFS has been reduced to eliminate the saturations at higher readings, with additional resistors to allow a more stable results.   </p>
+      <image-component tag="image" source="assets/PCB_version3.png"
+        subtitle="Image 8: Version 3 PCB Layout"></image-component>
+      <br/>
+      <h4>NFC Wireless Charger Prototype</h4>
+      <p>The first and final version of the charger is entirely functional and did not require any significant changes. It was able to output power through NFC Antenna at 13.56 Hz successfully although strong power transmission would require the MMMS sensor’s NFC antenna to be placed no more than 3 mm from the charging pad antenna.</p>
+      <image-component tag="image" source="assets/TopView_Charger.png"
+        subtitle="Image 9: Top view of charger"></image-component>
+        <br/>
+      <image-component tag="image" source="assets/BottomView_Charger.png"
+        subtitle="Image 10: Bottom view of charger"></image-component>
+      <br/>
+      <p>A dedicated wireless charging module was designed to support reliable and convenient recharging of the wearable device while maintaining enclosure integrity and ease of maintenance. The charging casing was fabricated using 3D printing and incorporated a snap-fit mechanism that enables rapid assembly and disassembly without the use of tools, allowing straightforward access to the charging PCB for
+
+inspection, debugging, or replacement.</p>
+
+      <p>To maximise charging efficiency, an internal alignment feature was introduced in the form of a recessed indent that positions the wearable device as close as possible to the charging coil, minimising the air gap and improving magnetic coupling between the transmitter and receiver coils. This design approach ensures consistent coil alignment during charging while preserving mechanical robustness and user convenience. </p>
+        <p>Overall, the wireless charger and its enclosure were designed to balance charging efficiency, manufacturability, and maintainability, supporting iterative development and long-term deployment of the wearable system</p>
+      <image-component tag="image" source="assets/ChargerCase_Top.png"
+        subtitle="Image 11: CAD of top charger casing"></image-component>
+      <br/>
+      <image-component tag="image" source="assets/ChargerCase_Bottom.png"
+        subtitle="Image 12: CAD of bottom charger casing"></image-component>
+      <br/>
+      <image-component tag="image" source="assets/Docked.png"
+        subtitle="Image 13: Device on charger"></image-component>
+    </div>
       <div id="sub-section-3-header-3">
         <h3>3.3. Design Objectives</h3>
         <p> The design of the wearable contianer is guided by several key objectives :
@@ -353,7 +427,7 @@
             </li>
             <br/>
             <li>
-              Modularity -- It should support quicl replacement or rearrangment of sensors for different study configurations.
+              Modularity -- It should support quick replacement or rearrangment of sensors for different study configurations.
             </li>
             <br/>
             <li>
@@ -385,22 +459,22 @@
         <p>
           The development follows a human-centered and iterative design workflow, where feedback from early prototypes directly informs subsequent refinements. The major iterations are summarized below.
           <image-component tag="image" source="assets/Silicone_encapsulation.png"
-          subtitle="Image 4: Encapsulated Electronics"></image-component>
+          subtitle="Image 14: Encapsulated Electronics"></image-component>
           <br/>
           The focus would be on how to contain the silicone encapsulation in image 1, to allow the device to be worn with straps.
         </p>
         <p>
           <ol>
             <li>
-              Iteration 1 –Baseline Enclosure : 
+              Iteration 1 – Baseline Enclosure : 
               <ul>
                 <li>Objective: Establish a proof-of-concept container for sensor placement and electrical integration  
                 </li>
                 <li>Material: TPU(Thermoplastic Polyurethane) using FDM 3D printing.</li>
                 <image-component tag="image" source="assets/Container_V1.png"
-                subtitle="Image 5: Container Version 1"></image-component>
+                subtitle="Image 15: Container Version 1"></image-component>
                 <image-component tag="image" source="assets/Container_V1_Stress_test.png"
-                subtitle="Image 6: Container Version 1 Stress Analysis"></image-component>
+                subtitle="Image 16: Container Version 1 Stress Analysis"></image-component>
                 <br/>
                 <li>Findings: Provided structural stability but limited flexibility; discomfort when worn on curved surfaces such as the arm and thigh; poor adhesion with the skin under motion. Stress was not properlly distributed to the whole container.</li>
                 <li>Insights: Need for softer, adaptive materials and improved strap integration.</li>
@@ -414,9 +488,9 @@
                 <li>Material: TPU (thermoplastic polyurethane).</li>
                 <li>Design Changes: Added an opening in the middle to allow the device to be worn in a horizontal confirguration.</li>
                 <image-component tag="image" source="assets/Container_V2.png"
-                subtitle="Image 7: Container Version 2"></image-component>
+                subtitle="Image 17: Container Version 2"></image-component>
                 <image-component tag="image" source="assets/Container_V2_Stress_test.png"
-                subtitle="Image 8: Container Version 2 Stress Analysis"></image-component>
+                subtitle="Image 18: Container Version 2 Stress Analysis"></image-component>
                 <br/>
                 <li>Findings: Device is able to be configured horizontally but awkward and weak linkage when strapped on to the body.</li>
                 <li>Insights: Reinforcement is needed to ensure the fitting to the body has increased comfort as well as stronger connections.</li>
@@ -429,9 +503,9 @@
                 <li>Material: TPU</li>
                 <li>Design Changes: Alteration of the strap holder's position to allow better comformity and curving to body parts.</li>
                 <image-component tag="image" source="assets/Container_V3.png"
-                subtitle="Image 9: Container Version 3"></image-component>
+                subtitle="Image 19: Container Version 3"></image-component>
                 <image-component tag="image" source="assets/Container_V3_Stress_test.png"
-                subtitle="Image 10: Container Version 3 Stress Analysis"></image-component>
+                subtitle="Image 20: Container Version 3 Stress Analysis"></image-component>
                 <br/>
                 <li>Findings: Better comfort and fit; however, more stressed was experienced on the connector</li>
                 <li>Insights: Reinforcement needed to reduce the stress experienced.</li>
@@ -444,13 +518,13 @@
                 <li>Material: TPU</li>
                 <li>Design Changes: circular design that uses friction fitting to hold the device with added curvature.</li>
                 <image-component tag="image" source="assets/Container_V5.png"
-                subtitle="Image 11: Container Version 4"></image-component>
+                subtitle="Image 21: Container Version 4"></image-component>
                 <image-component tag="image" source="assets/Container_V5_Stress_test.png"
-                subtitle="Image 12: Container Version 4 Stress Analysis"></image-component>
+                subtitle="Image 22: Container Version 4 Stress Analysis"></image-component>
                 <image-component tag="image" source="assets/Container_V5.5.png"
-                subtitle="Image 13: Container Version 4.5"></image-component>
+                subtitle="Image 23: Container Version 4.5"></image-component>
                 <image-component tag="image" source="assets/Container_V5.5_Stress_test.png"
-                subtitle="Image 14: Container Version 4.5 Stress Analysis"></image-component>
+                subtitle="Image 24: Container Version 4.5 Stress Analysis"></image-component>
                 <br/>
                 <li>Findings: Although the print time and material needed was siignificantly lower, the joints do experience further stress and that the friction fitting was not enough to ensure the stability of the device.</li>
                 <li>Insights: Going back to the previous design while including the curvature design into it. </li>
@@ -463,13 +537,13 @@
                 <li>Material: TPE (Thermoplastic Elastomer) </li>
                 <li>Design Changes: Separate the device into two parts to have a less bulkier look with added curvature to increase strength</li>
                 <image-component tag="image" source="assets/Container_V4.1.png"
-                subtitle="Image 15: Container Version 5.1"></image-component>
+                subtitle="Image 25: Container Version 5.1"></image-component>
                 <image-component tag="image" source="assets/Container_V4.1_Stress_test.png"
-                subtitle="Image 16: Container Version 5.1 Stress Analysis"></image-component>
+                subtitle="Image 26: Container Version 5.1 Stress Analysis"></image-component>
                 <image-component tag="image" source="assets/Container_V4.2.png"
-                subtitle="Image 17: Container Version 5.2"></image-component>
+                subtitle="Image 27: Container Version 5.2"></image-component>
                 <image-component tag="image" source="assets/Container_V4.2_Stress_test.png"
-                subtitle="Image 18: Container Version 5.2 Stress Analysis"></image-component>
+                subtitle="Image 28: Container Version 5.2 Stress Analysis"></image-component>
                 <br/>
                 <li>Findings: The curve designs has significantly reduce the amount of stress being experienced by the container, which allows better performance and conformity to the skin while maintaining strength. </li>
                 <li>Insights: Stress has been reduced, with curved straps holder. Next interation would improve on changing the designs to be more ergonomic with more curves to reduce the chances of the device snagging.</li>
@@ -482,34 +556,145 @@
                 <li>Material: TPE with Silicone Lining</li>
                 <li>Design Changes: More rounded edges with microchannels to increase silicone adhesion to the base. Electronics is now embedded into the container itself without the silicone encapsulation.</li>
                 <image-component tag="image" source="assets/Container_V6.png"
-                subtitle="Image 19: Container Version 6"></image-component>
+                subtitle="Image 29: Container Version 6"></image-component>
                 <image-component tag="image" source="assets/Container_V6_Stress_test.png"
-                subtitle="Image 20: Container Version 6 Stress Analysis"></image-component>
+                subtitle="Image 30: Container Version 6 Stress Analysis"></image-component>
                 <image-component tag="image" source="assets/Container_V6_section.png"
-                subtitle="Image 21: Container Version 6 Section Analysis"></image-component>
+                subtitle="Image 31: Container Version 6 Section Analysis"></image-component>
                 <image-component tag="image" source="assets/Container_V7.png"
-                subtitle="Image 22: Container Version 7"></image-component>
+                subtitle="Image 32: Container Version 7"></image-component>
                 <image-component tag="image" source="assets/Container_V7_section.png"
-                subtitle="Image 23: Container Version 7 Section Analysis"></image-component>
+                subtitle="Image 33: Container Version 7 Section Analysis"></image-component>
                 <image-component tag="image" source="assets/Container_V7_Stress_test.png"
-                subtitle="Image 24: Container Version 7 Stress Analysis"></image-component>
+                subtitle="Image 34: Container Version 7 Stress Analysis"></image-component>
                 <br/>
                 <li>Findings: The microchannels allows a physical lock for the layer of silicone to increase stability and adhesion to the skin. The improved curved edges reduces snagging occurence as well as stress loads on the joins.</li>
                 <li>Insights: The new design would need to be further tested for its functionality with the sensors.</li>
               </ul>
+            </li> 
+            <br/>
+            <li>Iteration 7 - New encapsulation for Version 2 PCB :
+              <ul>
+                <li>Objective: New encapsulation for version 2 of PCB</li>
+                <li>Material: TPU 95A with Silicone Lining</li>
+                <li>Design Changes: A smaller encapsulation with version 2 of PCB, similar to iteration 6 without the horizontal components due to its small size</li>
+                <image-component tag="image" source="assets/Iteration_7.png"
+                subtitle="Image 35: Container Version 7"></image-component>
+                <br/>
+                <image-component tag="image" source="assets/Iteration7_Comparison.jpg"
+                subtitle="Image 36: Size comparison of iteration 6 and 7"></image-component>
+                <br/>
+                <li>Findings: Although the encapsulation is now smaller, it leaves minimum space for the silicone to bond underneath, thus improper adhesion could be observed, which weakens its water resistance. </li>
+                <li>Insights: With the current PCB design, a whole redesign of the encapsulation is needed to allow for water resistance, quick debugging and access to the PCB.  </li>
+              </ul>
+              <br/>
+            <li> Iteration 8 - Hard Encapsulation for Version 2 PCB  :
+              <ul>
+                <li>Objective : Hard Encapsulation to allow quick debugging and testing of new PCB</li>
+                <li>Material : PLA and TPU 65D</li>
+                <li>Design Changes : Hard encapsulation that allows quick snap fit to allow debugging and access to the PCB to make electrical changes.  </li>
+                <br/>
+                <image-component tag="image" source="assets/Iteration8.png"
+                subtitle="Image 37: Container Version 8"></image-component>
+                <br/>
+                <image-component tag="image" source="assets/Iteration8_section.png"
+                subtitle="Image 38: Close up cross section"></image-component>
+                <br/>
+                <image-component tag="image" source="assets/Iteration8_bottom.png"
+                subtitle="Image 39: Bottom view"></image-component>
+                <br/>
+
+                <li>Findings: The hard encapsulation allows rapid development of the firmware and the necessary changes to the PCB. </li>
+                <li>Insights: Development of conforming encapsulation would be done with the next iteration.  </li>
+              
+              </ul>
+              <br/>
+              <li> Iteration 9 - Flexible resin encapsulation for Version 3 PCB  :
+              <ul>
+                <li>Objective : Soft resin encapsulation for first batch of working device</li>
+                <li>Material : Flexible resin 65D </li>
+                <li>Design Changes : Encapsulation will be separated into two parts and will be bonded and cured together once the PCB is encapsulated. Part of the walls have to be thickenned due to the nature of SLA printing.  </li>
+                <br/>
+                <image-component tag="image" source="assets/Iteration9.png"
+                subtitle="Image 40: Container Version 9"></image-component>
+                <br/>
+                <image-component tag="image" source="assets/Iteration9_section.png"
+                subtitle="Image 41: Close up cross section version 9"></image-component>
+                <br/>
+                <image-component tag="image" source="assets/Iteration9_bottom.png"
+                subtitle="Image 42: Bottom view version 9"></image-component>
+                <br/>
+                <li>Findings: Curing time greatly alters the rigidity and flexibility   </li>
+                <li>Insights: The right curing time needs to be found to ensure the right rigidity and flexibility is achieved  </li>
+              
+              </ul>
+
             </li>
           </ol>
         </p>
 
       </div>
-      <div id="sub-section-3-header-5">
-        <h3>3.5. Testing the Design</h3>
+    </div>
+    <br/>
+    <br/>
+    <sl-divider></sl-divider>
+    <br/>
+    <div>
+      <div id="section-header-4">
+        <h2> 4. Results and Findings</h2>
+        <h3>Iteration 1 - 6</h3>
         <p>A quick test of each design is done by using the container with the silicone encapsulation, and doing physical activities with it. We would measure if the design was correct by measuring the comfort of the container and how well it keeps the encapsulation in place with dynamic movement and sweat being present. </p>
-        <image-component tag="image" source="assets/Testing_horizontal.jpg"
-        subtitle="Image 25: Example of testing in Horizontal configuration"></image-component>
+        <image-component tag="image" source="assets/Testing_horizontal2.jpg"
+        subtitle="Image 43: Example of testing in Horizontal configuration"></image-component>
         <br/>
         <image-component tag="image" source="assets/Testing_vertical.jpg"
-        subtitle="Image 26: Example of testing in Vertical configuration"></image-component>
+        subtitle="Image 44: Example of testing in Vertical configuration"></image-component>
+        <br/>
+        <h3>Iteration 7-9</h3>
+        <p> With itertaion 7 to 9, testing of both the encapsulation and each of the individual sensor, except the HFS, was possible. Testing validation of the temperature sensor, PPG sensor are conducted in an enclosed environment and static conditions on the bicep respectively.</p>
+        <h4>Temperature Validation</h4>
+        <p>Temperature sensor performance was evaluated within a temperature and humidity controlled environmental chamber. Measurements were compared against CORE Body Temperature Sensor and Grant SQ16Plus temperature acquisition system to observe the accuracy and measure the response time of the device. </p>
+        <h4>Accuracy test:</h4>
+        <p>The environmental chamber temperature was sequentially increased from 32°C → 37°C → 42°C At each temperature step, the sensors were allowed to stabilise before recording measurements.</p>
+        <image-component tag="image" source="assets/CALERAVSADATALOGERVSHRPC.png"
+        subtitle="Image 45: Accuracy data"></image-component>
+        <p>The temperature accuracy validation demonstrated strong agreement between the developed wearable sensing node and the reference measurement systems, including the greenTEG CALERA Research device and the Grant SQ16Plus datalogger. Across multiple step changes in environmental temperature, all sensors exhibited consistent trends and converged to similar steady-state values, indicating high measurement accuracy of the proposed system. A slight positive offset was observed in the developed device, with temperature readings marginally higher than the reference systems by approximately 0.2–0.9°C. This deviation is attributed to minor calibration differences and potential variations in thermal coupling due to encapsulation.</p><p> Additionally, the developed sensor demonstrated a slightly faster transient response during temperature transitions, suggesting improved thermal responsiveness, likely due to reduced thermal mass and efficient heat transfer characteristics. Overall, the results validate the capability of the system to accurately and reliably measure temperature under controlled conditions.</p>
+        <table-component subtitle="Table 2: RMSE of sensors">
+        <div id="table-3"></div>
+        </table-component>
+        <p>The HRPC device exhibits a RMSE of 0.9606°C compared to the reference, which is almost a full degree of deviation, even though it follows the general trend of the data. The HRPC may require further calibration or suffers from a consistent thermal offset during the measurement period.</p>
+        <h4> Response time test:</h4>
+        <p>To evaluate sensor response characteristics, the device was initially stabilised at room temperature before being placed in the chamber set to 37°C. The time required for the sensor to reach thermal equilibrium was recorded.</p>
+        <image-component tag="image" source="assets/STABILISEDATALOGGER1.png"
+        subtitle="Image 46: Response time test 1"></image-component>
+        <br/>
+        <image-component tag="image" source="assets/STABILISEDATALGGER2.png"
+        subtitle="Image 47: Response time test 2"></image-component>
+        <br/>
+        <p> The data analysis reveals that the HRPC sensor exhibits a consistent measurement bias, resulting in a higher RMSE of 0.9606 °C As observed in both the ramp-up and the high-temperature stabilization graphs, the HRPC sensor maintains a steady vertical offset, consistently over-reading the actual temperature by nearly 1 °C. However, because the HRPC sensor tracks the slope and stabilization of the reference curve perfectly without diverging further at higher temperatures, the error appears to be a systematic linear offset rather than a scaling or sensitivity issue. Implementing a simple calibration correction factor would likely bring the HRPC sensor readings into much closer agreement with the reference standard.</p>
+        <h4>PPG validation:</h4>
+        <p>The heart rate sensing performance of the integrated PPG sensor was evaluated by comparing measurements obtained from the developed wearable device with two commercial reference devices, the Polar Verity Sense optical heart rate monitor and the Polar H10 ECG chest strap.</p>
+        <p>The wearable sensing node was positioned on the biceps region of the arm while the subject remained stationary. The ECG-based Polar H10 served as the control reference because ECG directly measures electrical cardiac activity and is widely considered the gold standard for heart rate measurement. </p>
+        <image-component tag="image" source="assets/Bicep.jpg"
+        subtitle="Image 48: Device on bicep"></image-component>
+        <br/>
+        <image-component tag="image" source="assets/PPG.png"
+        subtitle="Image 49: PPG validation"></image-component>
+        <br/>
+        <p>The PPG validation results demonstrate that the developed wearable sensing node is capable of accurately capturing cardiac pulse signals. The PPG waveform obtained from the device shows strong temporal correlation with the ECG signal measured using the Polar H10, which serves as the reference standard for cardiac activity. Despite minor temporal offsets, which can be attributed to pulse transit time and lack of precise signal synchronisation, the peaks in the PPG signal consistently align with the ECG-derived heartbeats.</p>
+        <p>Furthermore, the PPG waveform exhibits clear pulsatile characteristics, indicating effective optical sensing and signal acquisition. When compared with the commercial Polar Verity Sense device, the developed sensor demonstrates comparable signal behaviour, although slight differences in amplitude and noise levels are observed. These results confirm the feasibility of the integrated PPG sensor for heart rate monitoring in wearable applications.</p>
+        <h4>Encapsulation stress-strain test</h4>
+        <p>With the sensitivity to curing time of the flexible resin, a strain-stress test was conducted to identify the optimal curing time for precise rigidity and flexibility. This was validated through the use of Instron instrument to measure the young modulus of each curing time. </p>
+        <p>The curing time are as follows :  </p>
+        <ul>
+          <li>5 minutes at 30°C</li>
+          <li>10 minutes at 30°C</li>
+          <li>10 minutes at 60°C</li>
+        </ul>
+        <image-component tag="image" source="assets/Stress.png"
+        subtitle="Image 50: Stress-Strain test on encapsulation"></image-component>
+        <p>The stress–strain curves demonstrate a clear dependence of mechanical properties on curing conditions. Samples cured for longer durations and at elevated temperatures exhibit increased stiffness, as indicated by the steeper initial slope of the stress–strain curve.</p><p> Additionally, the maximum stress achieved before failure increases with curing time and temperature, suggesting improved mechanical strength. This behaviour can be attributed to increased crosslinking density within the polymer matrix, resulting in a more rigid and mechanically robust encapsulation. Conversely, samples cured at lower temperatures and shorter durations exhibit lower stiffness and strength, indicating incomplete curing and reduced structural integrity.</p>
+        <p>With the result, the curing time of 10 minutes at 30 °C was chosen as the best in rigidity and flexibility.</p>
       </div>
     </div>
 
@@ -518,39 +703,62 @@
     <br />
     <sl-divider></sl-divider>
     <div>
-      <div id="section-header-4">
-      <h2> 4.Challenges and Shortcomings </h2>
+      <div id="section-header-5">
+      <h2> 5.Challenges and Shortcomings </h2>
       </div>
 
       <div>
-        <p>One of the major challenges encountered in this project was the absence of a fully operational sensing device during the early stages of container design and iteration. Without a complete hardware prototype containing active sensors and circuitry, it was difficult to evaluate how different enclosure materials, wall thicknesses, and mounting configurations might influence signal quality, thermal behavior, and overall system functionality. This limitation meant that early iterations of the container were designed primarily based on dimensional estimates and theoretical considerations rather than empirical feedback. Consequently, design refinements such as venting geometry, internal supports, and sensor alignment features had to be postponed until the functional device became available for integration tests. This delay emphasized the importance of parallel development between the hardware and mechanical teams to ensure iterative validation and compatibility between the sensing modules and their physical housing.</p>
-        <p>Another key challenge was achieving reliable adhesion between the soft silicone overmold and the rigid 3D-printed encapsulation. Silicone is a chemically inert and non-polar material that naturally resists bonding to most substrates, including common 3D printing materials such as PLA and TPU. Initial attempts to mechanically interlock the layers or use conventional adhesives resulted in delamination and poor sealing under flexing or sweat exposure. To overcome this, surface plasma treatment was introduced to modify the surface energy of the printed enclosure, allowing the silicone to adhere more effectively during curing. While this method improved bonding consistency, it added complexity to the fabrication workflow and required careful control of plasma exposure parameters to avoid material degradation. The experience highlighted the challenges of integrating soft and rigid materials in wearable systems and underscored the need for process optimization when developing hybrid enclosures for body-mounted devices.</p>
+        <h3>Iteration 1-6</h3>
+        <p>One of the major challenges encountered in this project was the absence of a fully operational sensing device during the early stages of container design and iteration. Without a complete hardware prototype containing active sensors and circuitry, it was difficult to evaluate how different enclosure materials, wall thicknesses, and mounting configurations might influence signal quality, thermal behavior, and overall system functionality. </p>
+        <p>This limitation meant that early iterations of the container were designed primarily based on dimensional estimates and theoretical considerations rather than empirical feedback. Consequently, design refinements such as venting geometry, internal supports, and sensor alignment features had to be postponed until the functional device became available for integration tests. This delay emphasized the importance of parallel development between the hardware and mechanical teams to ensure iterative validation and compatibility between the sensing modules and their physical housing.</p>
+        <p>Another key challenge was achieving reliable adhesion between the soft silicone overmold and the rigid 3D-printed encapsulation. Silicone is a chemically inert and non-polar material that naturally resists bonding to most substrates, including common 3D printing materials such as PLA and TPU. Initial attempts to mechanically interlock the layers or use conventional adhesives resulted in delamination and poor sealing under flexing or sweat exposure.</p>
+        <p> To overcome this, surface plasma treatment was introduced to modify the surface energy of the printed enclosure, allowing the silicone to adhere more effectively during curing. While this method improved bonding consistency, it added complexity to the fabrication workflow and required careful control of plasma exposure parameters to avoid material degradation. The experience highlighted the challenges of integrating soft and rigid materials in wearable systems and underscored the need for process optimization when developing hybrid enclosures for body-mounted devices.</p>
         <image-component tag="image" source="assets/Surface_test.jpg"
-        subtitle="Image 27: Silicone Surface Testing"></image-component>
+        subtitle="Image 51: Silicone Surface Testing"></image-component>
         <p>Image 24 shows the different strength and time the 3D printed part was put into the plasma treatment amchine. It was concluded that the best material adhesion comes from treating the part with 50% power at 2 minute.</p>
       
       </div>
       <p>The table below summarises other small shortcoming that was faced during the project.</p>
       <br/>
-      <table-component subtitle="Table 2: Challenges faced during the project">
+      <table-component subtitle="Table 3: Challenges faced during the project">
       <div id="table-1"></div>
       </table-component>
-      
-
-      
       <br/>
+      <h3>Iteration 7-9</h3>
+      <p>Manufacturing small, thin-walled encapsulations with flexible resin presents significant mechanical and chemical challenges, primarily due to the material's low green strength and susceptibility to deformation. During the printing process, the delicate structures often succumb to suction forces during the peel cycle, leading to layer tearing or total print failure. Even when successfully printed, these thin geometries are highly prone to warping and dimensional instability caused by uneven UV penetration and the high shrinkage rates inherent to elastomers.</p>
+      <p>Furthermore, oxygen inhibition often leaves a tacky surface finish on thin sections, while residual resin trapped in small cavities can cause internal pressure and cracking during post-curing, necessitating a highly optimized balance of slow lift speeds and specialized curing environments, such as underwater UV exposure, to ensure structural integrity.</p>
+      <p>To ensure these encapsulated sensors meet the rigorous demands of long-term wearable use, extensive further testing and validation are required. Future protocols must focus on the mechanical durability of the thin-walled housing through cyclic fatigue testing and environmental stress-cracking analysis to simulate the effects of sweat, skin oils, and varying temperatures.</p>
+      <p>The current</p>
+      <p>Additionally, rigorous benchtop validation is needed to confirm that the encapsulation does not interfere with signal transmission or introduce motion artifacts, particularly for optical sensors. Moving beyond static conditions to active-use scenarios will be critical in determining the sensor’s "real-world" reliability and ensuring the flexible housing maintains its hermetic seal and comfort profile over extended wear periods.</p>
+      <br/>
+      <h3>Scalability</h3>
+      <p>The manufacturing process for the sensor network is currently hindered by the intensive manual labor required for individual encapsulation, which presents a significant barrier to large-scale production. Each sensor must be manually positioned within its housing before the resin is poured or printed, followed by a meticulous cleaning and post-processing stage to ensure no residual resin interferes with the sensitive optical components.</p>
+      <p>This "hand-crafted" approach not only increases the risk of human error and structural inconsistency across different units but also limits the throughput of the manufacturing pipeline. As a comprehensive heat health assessment typically requires a multi-site network of several sensors per user to be effective, the current lack of an automated or high-volume assembly process makes scaling the system for large populations—such as an entire military platoon or an industrial workforce—logistically and economically challenging.</p>
+      
     </div> 
-
+    <br />
+    <br />
+    <sl-divider></sl-divider>
+    <div id="section-header-5">
+      <h2>5. Conclusion</h2>
+      <p>The development and validation of this multimodal wearable sensor network demonstrate a significant step toward non-invasive heat health assessment. The integration of the HRPC sensor with flexible resin encapsulation successfully addressed the need for a form-fitting, durable device capable of operating in physically demanding environments.</p>
+      <p>Most notably, the validation trials against the Polar H10 ECG gold standard confirmed the high fidelity of the HRPC’s optical sensing capabilities. The near-perfect overlay of the HRPC heart rate data with the electrical reference—maintaining a tight correlation during both rapid transitions and steady-state plateaus—validates that the device can provide medical-grade accuracy essential for monitoring exertional heat illness risks.</p>
+      <p>However, the iterative design process also highlighted critical manufacturing constraints associated with flexible materials. While the choice of flexible resin provided the necessary ergonomics for skin-contact sensors, it introduced challenges such as low green strength, susceptibility to suction-induced deformation during printing, and dimensional instability during post-curing.</p>
+      <p>The consistent systematic bias observed in the Polar PPG comparison further underscores the necessity of rigorous calibration for all optical components. Ultimately, this project establishes a functional framework for a heat health monitoring system, proving that while hardware accuracy is achievable, the transition from benchtop prototype to a field-ready wearable requires a meticulous balance between material science and sensor calibration.</p>
+    </div>
     <br />
     <br />
     <sl-divider></sl-divider>
     <div>
-      <div id="section-header-5">
-      <h2> 5.Future Plans </h2>
+      <div id="section-header-6">
+      <h2> 6. Future Plans </h2>
       </div>
-      <p>Moving forward, the project will prioritize establishing a more integrated development workflow between hardware, sensor, and mechanical design teams to ensure that enclosure iterations can be tested on a fully functional prototype at each stage. This will allow for real-time feedback on how design changes affect sensing accuracy, comfort, and durability. Concurrently, further material experiments will be conducted to optimize the bonding between silicone and rigid encapsulations — including testing alternative surface primers, mechanical interlock geometries, and plasma treatment parameters for improved reliability and scalability. In parallel, modular mock-up devices will be fabricated to simulate sensor configurations and enable rapid enclosure prototyping without risking damage to electronic components. The ultimate goal is to achieve a robust, manufacturable, and ergonomic container design that ensures sensor stability, wearer comfort, and reliable physiological signal acquisition under dynamic real-world conditions.</p>
-      <image-component tag="image" source="assets/Gantt.png"
-        subtitle="Image 28: Gantt Chart"></image-component>
+      <p> Moving forward, the primary objective is to transition the device from a validated prototype to a field-hardened system capable of long-term autonomous operation. Future iterations will focus on refining the manufacturing pipeline for the flexible housing, exploring advanced post-curing techniques such as submerged UV exposure to eliminate surface tackiness and oxygen inhibition in thin-walled sections.</p>
+      <p>Additionally, the implementation of a software-based calibration layer is planned to correct the systematic offsets identified during validation. By integrating a dynamic compensation algorithm, the system can provide more consistent readings across a diverse range of users and environmental conditions, ensuring that minor hardware variances do not compromise the integrity of the heat health assessment.</p>
+
+      <image-component tag="image" source="assets/Measurement_Placement.png"
+        subtitle="Image 52: Placement of device"></image-component>
+      <p>Beyond hardware refinement, extensive "real-world" validation is required to assess the device’s performance during high-intensity physical activity. Future research will involve longitudinal studies to evaluate the mechanical durability of the thin-walled encapsulation under repetitive stress and exposure to human sweat and environmental contaminants.</p>  
     </div>
     <!-- This is an example of how you can use the references component to create references -->
     <div id="references" class="references">
@@ -587,6 +795,16 @@
         <li>
           Ellebrecht, D. B., Gola, D., & Kaschwich, M. (2022). Evaluation of a wearable in-ear sensor for temperature and heart rate monitoring: A pilot study. Journal of Medical Systems, 46(12), 91. https://doi.org/10.1007/s10916-022-01872-6
         </li>
+        <li>Gujarathi, T., & Bhole, K. (2019). GAIT ANALYSIS USING IMU SENSOR. 2019 10th International Conference on Computing, Communication and Networking Technologies (ICCCNT). https://doi.org/10.1109/icccnt45670.2019.8944545</li>
+        <li>H.A.M. Daanen, Veerle Kohlen, & Teunissen, L. (2023). Heat flux systems for body core temperature assessment during exercise. 112, 103480–103480. https://doi.org/10.1016/j.jtherbio.2023.103480</li>
+        <li>Hunold, S., Mietzsch, E., & Werner, J. (1992). Thermographic studies on patterns of skin temperature after exercise. European Journal of Applied Physiology and Occupational Physiology, 65(6), 550–554. https://doi.org/10.1007/bf00602364</li>
+        <li>Lo Presti, D., Santucci, F., Massaroni, C., Formica, D., Setola, R., & Schena, E. (2021). A multi-point heart rate monitoring using a soft wearable system based on fiber optic technology. Scientific Reports, 11(1). https://doi.org/10.1038/s41598-021-00574-2</li>
+        <li>Moon, S., Kim, S. S., & Choi, B. (2024). Comparative feasibility study of physiological signals from wristband-type wearable sensors to assess occupants’ thermal comfort. Energy and Buildings, 308, 114032. https://doi.org/10.1016/j.enbuild.2024.114032</li>
+        <li>Nishiyasu, T., Shi, X., Gillen, C. M., Mack, G. W., & Nadel, E. R. (1992). Comparison of the forearm and calf blood flow response to thermal stress during dynamic exercise. Medicine and Science in Sports and Exercise, 24(2), 213–217. https://pubmed.ncbi.nlm.nih.gov/1549010/</li>
+        <li>Piil, J. F., Kingma, B., Morris, N. B., Christiansen, L., Ioannou, L. G., Flouris, A. D., & Nybo, L. (2021). Proposed framework for forecasting heat-effects on motor-cognitive performance in the Summer Olympics. Temperature, 8(3), 262–283. https://doi.org/10.1080/23328940.2021.1957367</li>
+        <li>Tamura, T., Huang, M., Yoshimura, T., Umezu, S., & Ogata, T. (2022). An Advanced Internet of Things System for Heatstroke Prevention with a Noninvasive Dual-Heat-Flux Thermometer. Sensors, 22(24), 9985. https://doi.org/10.3390/s22249985</li>
+        <li>Walter, E. J., & Carraretto, M. (2016). The neurological and cognitive consequences of hyperthermia. Critical Care, 20(1). https://doi.org/10.1186/s13054-016-1376-4</li>
+        <li>Zhang, Y., Chad Webb, R., Luo, H., Xue, Y., Kurniawan, J., Cho, N. H., Krishnan, S., Li, Y., Huang, Y., & Rogers, J. A. (2015). Theoretical and Experimental Studies of Epidermal Heat Flux Sensors for Measurements of Core Body Temperature. Advanced Healthcare Materials, 5(1), 119–127. https://doi.org/10.1002/adhm.201500110</li>
       </ul>
     </div>
   </div>
